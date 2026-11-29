@@ -1,48 +1,48 @@
 {
-  "datum": "2026-11-28",
+  "datum": "2026-11-29",
   "status": "wacht_op_keuze",
   "slack_kanaal": "C0C1MU54N81",
-  "slack_ts": "1795850170.396489",
+  "slack_ts": "1795936408.596479",
   "eigen_ts": [
-    "1795850170.396489",
-    "1795850171.857199",
-    "1795850173.493079",
-    "1795850176.074759"
+    "1795936408.596479",
+    "1795936410.274819",
+    "1795936412.189979",
+    "1795936414.708219"
   ],
   "opties": [
     {
       "nr": 1,
-      "kop": "Netbeheer kost je flink meer",
-      "samenvatting": "Vanaf januari betaal je meer voor je aansluiting op het stroom- en gasnet. Die vaste kosten betaal je hoe weinig je ook verbruikt.\nBij Stedin zijn een gas- en stroomaansluiting samen bijna 14 euro per maand duurder. Bij Liander gaat stroom 25 procent omhoog.",
-      "todo": "Check je energierekening in januari en reken na of je voorschot nog klopt.",
-      "bron": "RTL Nieuws, 27 november",
-      "artikel_url": "https://www.rtl.nl/nieuws/economie/artikel/5667541/je-bent-fors-meer-kwijt-aan-netbeheerkosten-voor-je-gas-en",
-      "slide": "slides/2026-11-28-1.png",
-      "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/slides/2026-11-28-1.png",
-      "slack_ts": "1795850171.857199"
+      "kop": "Personeelskorting straks niet meer onbelast",
+      "samenvatting": "De belastingvrije personeelskorting verdwijnt per 1 januari 2027, als de Eerste Kamer instemt. Die korting moet dan uit de vrije ruimte van de werkkostenregeling komen.\nZit die vol, dan betaal je als werkgever 80 procent naheffing. Minder ruimte dus voor kerstpakket en uitje.",
+      "todo": "Ondernemer? Reken je vrije ruimte voor 2027 alvast na en bespreek met je adviseur wat je personeel nog onbelast kunt geven.",
+      "bron": "AD, 28 november",
+      "artikel_url": "https://www.ad.nl/economie/werkkostenregeling-en-personeelskorting-op-de-schop-einde-van-een-personeelsfeest-en-het-kerstpakket~ae41c3a4/",
+      "slide": "slides/2026-11-29-1.png",
+      "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/slides/2026-11-29-1.png",
+      "slack_ts": "1795936410.274819"
     },
     {
       "nr": 2,
-      "kop": "Verplichte AOV zzp'ers uitgesteld",
-      "samenvatting": "De verplichte arbeidsongeschiktheidsverzekering voor zelfstandigen komt er niet in januari 2030. UWV en Belastingdienst hebben het te druk.\nNu is maar een kwart van de zzp'ers verzekerd. Word je langdurig ziek zonder buffer, dan beland je al snel in de bijstand.",
-      "todo": "Zet op een rij wat er gebeurt als je langdurig uitvalt en bespreek dat met je adviseur.",
-      "bron": "RTL Nieuws, 27 november",
-      "artikel_url": "https://www.rtl.nl/nieuws/economie/artikel/5667497/uitstel-verplichte-arbeidsongeschiktheidsverzekering-zzp",
-      "slide": "slides/2026-11-28-2.png",
-      "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/slides/2026-11-28-2.png",
-      "slack_ts": "1795850173.493079"
+      "kop": "Kamer verhuren wordt makkelijker",
+      "samenvatting": "Het kabinet wil hospitaverhuur aantrekkelijker maken met tijdelijke huurcontracten. Verkoop je je huis, dan vervalt het contract, zodat banken minder risico zien.\nDe wet moet nog door de Kamer en gaat mogelijk pas per 1 juli in.",
+      "todo": "Denk je aan een kamer verhuren? Check eerst de regels van je gemeente en vraag toestemming aan je hypotheekverstrekker.",
+      "bron": "NOS, 28 november",
+      "artikel_url": "https://nos.nl/l/2641370",
+      "slide": "slides/2026-11-29-2.png",
+      "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/slides/2026-11-29-2.png",
+      "slack_ts": "1795936412.189979"
     },
     {
       "nr": 3,
-      "kop": "Drinkwater wordt weer duurder",
-      "samenvatting": "Vitens, het grootste drinkwaterbedrijf van Nederland, verhoogt volgend jaar de tarieven om te investeren. Voor een tweepersoonshuishouden is dat zo'n 6 euro per jaar.\nDaarbovenop stijgt de belasting op leidingwater met 10 cent per kuub.",
-      "todo": "Neem je vaste lasten voor 2027 door en pas je budget aan waar nodig.",
-      "bron": "NU.nl, 27 november",
-      "artikel_url": "https://www.nu.nl/economie/6418008/consumenten-gaan-volgend-jaar-meer-betalen-voor-drinkwater.html",
-      "slide": "slides/2026-11-28-3.png",
-      "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/slides/2026-11-28-3.png",
-      "slack_ts": "1795850176.074759"
+      "kop": "Graadje lager scheelt flink",
+      "samenvatting": "Gas kost met een variabel contract bij de grote aanbieders nu zo'n 1,90 euro per kuub. Een graad lager stoken scheelt 6 tot 10 procent gas.\nVoor een oud hoekhuis is dat zo'n 120 kuub per jaar, ruim 200 euro.",
+      "todo": "Check je thermostaat en je energiecontract. Zet de verwarming lager als je weg bent, maar niet helemaal uit.",
+      "bron": "RTL Nieuws, 27 november",
+      "artikel_url": "https://www.rtl.nl/nieuws/economie/artikel/5667522/koude-herfst-duur-gas-hoeveel-scheelt-een-lagere-thermostaat",
+      "slide": "slides/2026-11-29-3.png",
+      "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/slides/2026-11-29-3.png",
+      "slack_ts": "1795936414.708219"
     }
   ],
-  "akiflow_task_id": "b03f92a5-14f0-4414-884a-5a45725e00ab"
+  "akiflow_task_id": "c6bc8e22-c5e7-44a0-a1d4-aea655892131"
 }
