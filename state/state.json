@@ -1,6 +1,6 @@
 {
   "datum": "2026-11-29",
-  "status": "wacht_op_keuze",
+  "status": "ingepland",
   "slack_kanaal": "C0C1MU54N81",
   "slack_ts": "1795936408.596479",
   "eigen_ts": [
@@ -44,5 +44,11 @@
       "slack_ts": "1795936414.708219"
     }
   ],
-  "akiflow_task_id": "c6bc8e22-c5e7-44a0-a1d4-aea655892131"
+  "akiflow_task_id": "c6bc8e22-c5e7-44a0-a1d4-aea655892131",
+  "gekozen": [
+    2
+  ],
+  "instagram": "6b0bdc1516ff01c0e50aba60",
+  "facebook": "6b0bdc166c638cc0699dd7a0",
+  "ingepland_op": "2026-11-29T12:00:00+01:00"
 }
