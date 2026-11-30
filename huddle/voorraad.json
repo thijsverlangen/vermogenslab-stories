@@ -1,0 +1,28 @@
+{
+  "voorraad": [
+    {
+      "id": "hypotheek-30-jaar",
+      "vraag": "Gaat mijn eigenwoninghypotheek na 30 jaar renteaftrek automatisch naar box 3?",
+      "antwoord": "Ja. Je eigenwoninghypotheek valt in box 1. Daar trek je de hypotheekrente af van je inkomen.\n\nDie renteaftrek krijg je maximaal 30 jaar. Daarna stopt de aftrek in box 1 en verhuist de lening naar box 3.\n\nHeb je de lening al van vóór 2001? Dan tellen die 30 jaar vanaf 1 januari 2001. Dan verhuist die lening dus in 2031 als gewone schuld naar box 3.\n\nJe huis zelf blijft gewoon in box 1.",
+      "gecheckt_door": "Thijs (voorbeeld 30 nov 2026)"
+    },
+    {
+      "id": "pensioen-na-aow",
+      "vraag": "Kun je na je AOW-leeftijd met terugwerkende kracht pensioenbeleggen?",
+      "antwoord": "Je past geen oude aangiften aan. Je stort nu, en de inleg trek je af in box 1 in het jaar van de storting.\n\nDie aftrek haal je uit je jaarruimte, of uit je reserveringsruimte: ongebruikte jaarruimte van eerdere jaren, in beginsel tot 10 jaar terug.\n\nOok na je AOW-leeftijd mag je nog inleggen. Dat stopt als je bij het begin van het jaar al 5 jaar boven je AOW-leeftijd zit.\n\nBereken je ruimte met het hulpmiddel van de Belastingdienst.",
+      "gecheckt_door": "Project Vermogen (30 nov 2026)"
+    },
+    {
+      "id": "renteaftrek-stopzetten",
+      "vraag": "Kun je de aftrek in box 1 stopzetten en de lening naar box 3 verhuizen?",
+      "antwoord": "Nee, niet zomaar. Zolang je lening een eigenwoningschuld is, blijft die in box 1. De renteaftrek in box 1 kun je niet zelf uitzetten.\n\nAlleen als de lening niet meer aan de voorwaarden voldoet, stopt de aftrek in box 1 en verhuist de schuld naar box 3.\n\nBij een lening vanaf 2013 gebeurt dat als je hem aflossingsvrij maakt. Dan los je niet meer in 30 jaar annuïtair of lineair af.\n\nBij oudere leningen met overgangsrecht is dat vaak lastiger, omdat daar geen aflossingseis geldt.",
+      "gecheckt_door": "Project Vermogen (30 nov 2026)"
+    },
+    {
+      "id": "lijfrente-eerder",
+      "vraag": "Kun je een lijfrente al laten uitkeren vóór je AOW-leeftijd?",
+      "antwoord": "Ja. Bij een oudedagslijfrente mag de uitkering eerder ingaan dan je AOW-leeftijd. De eerste uitkering moet uiterlijk 5 jaar na je AOW-jaar binnen zijn.\n\nBegin je eerder dan je AOW-jaar, dan moet een lijfrenterekening langer uitkeren: 20 jaar plus het aantal jaren dat je eerder begint.\n\nBlijf je binnen die voorwaarden, dan is er geen boete. De uitkeringen tel je in box 1 bij je inkomen.",
+      "gecheckt_door": "Project Vermogen (30 nov 2026)"
+    }
+  ]
+}
