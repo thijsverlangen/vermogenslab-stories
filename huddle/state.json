@@ -1,0 +1,10 @@
+{
+  "datum": "2026-12-03",
+  "status": "wacht_op_keuze",
+  "id": "pv-reserveringsruimte-inhalen",
+  "bron_van_vraag": "pv-story-vragen/2026-12-03.md (Project Vermogen-bot), herschreven en gecheckt bij Belastingdienst (aftrekken lijfrentepremies)",
+  "vraag": "Nooit aan pensioenbeleggen gedaan? Kun je oude ruimte nog inhalen?",
+  "slide": "huddle/slides/2026-12-03.png",
+  "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/huddle/slides/2026-12-03.png",
+  "slack_ts": "1796281811.941989"
+}
