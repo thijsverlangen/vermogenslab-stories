@@ -1,15 +1,10 @@
 {
-  "datum": "2026-12-03",
-  "status": "ingepland",
-  "id": "pv-reserveringsruimte-inhalen",
-  "bron_van_vraag": "pv-story-vragen/2026-12-03.md (Project Vermogen-bot), herschreven en gecheckt bij Belastingdienst (aftrekken lijfrentepremies)",
-  "vraag": "Nooit aan pensioenbeleggen gedaan? Kun je oude ruimte nog inhalen?",
-  "slide": "huddle/slides/2026-12-03.png",
-  "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/huddle/slides/2026-12-03.png",
-  "slack_ts": "1796281811.941989",
-  "buffer_ids": {
-    "instagram": "6b114ecc8bf2d5522a15a6d4",
-    "facebook": "6b114ecdfb2975e9ec3b2f7a"
-  },
-  "gepland_voor": "2026-12-03T17:00:00+01:00"
+  "datum": "2026-12-08",
+  "status": "wacht_op_keuze",
+  "id": "pv-aflossingsvrij-renteaftrek",
+  "bron_van_vraag": "pv-story-vragen/2026-12-08.md (Project Vermogen-bot), herschreven en gecheckt bij Belastingdienst (hypotheekrente aftrekken)",
+  "vraag": "Hypotheek aflossingsvrij maken om te beleggen. Wat doet dat met je aftrek?",
+  "slide": "huddle/slides/2026-12-08.png",
+  "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/huddle/slides/2026-12-08.png",
+  "slack_ts": "1796713634.103619"
 }
