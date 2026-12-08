@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-08",
-  "status": "wacht_op_keuze",
+  "status": "geen_keuze",
   "id": "pv-aflossingsvrij-renteaftrek",
   "bron_van_vraag": "pv-story-vragen/2026-12-08.md (Project Vermogen-bot), herschreven en gecheckt bij Belastingdienst (hypotheekrente aftrekken)",
   "vraag": "Hypotheek aflossingsvrij maken om te beleggen. Wat doet dat met je aftrek?",
