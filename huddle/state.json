@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-10",
-  "status": "wacht_op_keuze",
+  "status": "geen_keuze",
   "id": "pv-depositogarantie-spreiden",
   "bron_van_vraag": "pv-story-vragen/2026-12-10.md (Project Vermogen-bot), herschreven en gecheckt bij DNB (depositogarantie)",
   "vraag": "Spaargeld spreiden: hoe werkt de depositogarantie?",
