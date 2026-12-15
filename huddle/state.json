@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-15",
-  "status": "wacht_op_keuze",
+  "status": "geen_keuze",
   "id": "pv-verhuurde-woning-leegwaarderatio",
   "bron_van_vraag": "pv-story-vragen/2026-12-15.md (Project Vermogen-bot), herschreven en gecheckt bij Belastingdienst (waarde verhuurde woning, tabel leegwaarderatio 2023-2026)",
   "vraag": "Verhuurde woning in box 3: geef je gewoon de WOZ-waarde op?",
