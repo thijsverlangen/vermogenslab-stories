@@ -1,10 +1,10 @@
 {
-  "datum": "2026-12-10",
-  "status": "geen_keuze",
-  "id": "pv-depositogarantie-spreiden",
-  "bron_van_vraag": "pv-story-vragen/2026-12-10.md (Project Vermogen-bot), herschreven en gecheckt bij DNB (depositogarantie)",
-  "vraag": "Spaargeld spreiden: hoe werkt de depositogarantie?",
-  "slide": "huddle/slides/2026-12-10.png",
-  "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/huddle/slides/2026-12-10.png",
-  "slack_ts": "1796886763.881959"
+  "datum": "2026-12-15",
+  "status": "wacht_op_keuze",
+  "id": "pv-verhuurde-woning-leegwaarderatio",
+  "bron_van_vraag": "pv-story-vragen/2026-12-15.md (Project Vermogen-bot), herschreven en gecheckt bij Belastingdienst (waarde verhuurde woning, tabel leegwaarderatio 2023-2026)",
+  "vraag": "Verhuurde woning in box 3: geef je gewoon de WOZ-waarde op?",
+  "slide": "huddle/slides/2026-12-15.png",
+  "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/huddle/slides/2026-12-15.png",
+  "slack_ts": "1797318516.281099"
 }
