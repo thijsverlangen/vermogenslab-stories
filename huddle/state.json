@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-17",
-  "status": "wacht_op_keuze",
+  "status": "geen_keuze",
   "id": "pv-studieschuld-aflossen-box3",
   "bron_van_vraag": "pv-story-vragen/2026-12-17.md (Project Vermogen-bot), herschreven en gecheckt bij DUO (rentepercentages 2027) en Belastingdienst (schulden en drempel box 3)",
   "vraag": "Studieschuld aflossen nu de rente stijgt? En hoe telt hij in box 3?",
