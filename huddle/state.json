@@ -1,10 +1,10 @@
 {
-  "datum": "2026-12-17",
-  "status": "geen_keuze",
-  "id": "pv-studieschuld-aflossen-box3",
-  "bron_van_vraag": "pv-story-vragen/2026-12-17.md (Project Vermogen-bot), herschreven en gecheckt bij DUO (rentepercentages 2027) en Belastingdienst (schulden en drempel box 3)",
-  "vraag": "Studieschuld aflossen nu de rente stijgt? En hoe telt hij in box 3?",
-  "slide": "huddle/slides/2026-12-17.png",
-  "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/huddle/slides/2026-12-17.png",
-  "slack_ts": "1797491647.476119"
+  "datum": "2026-12-22",
+  "status": "wacht_op_keuze",
+  "id": "pv-box3-schuld-wegstrepen",
+  "bron_van_vraag": "pv-story-vragen/2026-12-22.md (Project Vermogen-bot), herschreven en gecheckt bij Belastingdienst (berekening box 3-inkomen 2026)",
+  "vraag": "Mag je een schuld in box 3 wegstrepen tegen je beleggingen?",
+  "slide": "huddle/slides/2026-12-22.png",
+  "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/huddle/slides/2026-12-22.png",
+  "slack_ts": "1797923796.510149"
 }
