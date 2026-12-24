@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-24",
-  "status": "wacht_op_keuze",
+  "status": "geen_keuze",
   "id": "pv-dividend-voor-31-december",
   "bron_van_vraag": "pv-story-vragen/2026-12-24.md (Project Vermogen-bot), herschreven en gecheckt bij Belastingdienst (dividendbelasting en box 2-tarieven 2026)",
   "vraag": "Moet je dividend uit je bv vóór 31 december regelen?",
