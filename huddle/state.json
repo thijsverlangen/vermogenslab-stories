@@ -1,10 +1,10 @@
 {
-  "datum": "2026-12-22",
-  "status": "geen_keuze",
-  "id": "pv-box3-schuld-wegstrepen",
-  "bron_van_vraag": "pv-story-vragen/2026-12-22.md (Project Vermogen-bot), herschreven en gecheckt bij Belastingdienst (berekening box 3-inkomen 2026)",
-  "vraag": "Mag je een schuld in box 3 wegstrepen tegen je beleggingen?",
-  "slide": "huddle/slides/2026-12-22.png",
-  "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/huddle/slides/2026-12-22.png",
-  "slack_ts": "1797923796.510149"
+  "datum": "2026-12-24",
+  "status": "wacht_op_keuze",
+  "id": "pv-dividend-voor-31-december",
+  "bron_van_vraag": "pv-story-vragen/2026-12-24.md (Project Vermogen-bot), herschreven en gecheckt bij Belastingdienst (dividendbelasting en box 2-tarieven 2026)",
+  "vraag": "Moet je dividend uit je bv vóór 31 december regelen?",
+  "slide": "huddle/slides/2026-12-24.png",
+  "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/huddle/slides/2026-12-24.png",
+  "slack_ts": "1798096691.271279"
 }
