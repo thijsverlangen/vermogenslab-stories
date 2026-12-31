@@ -3,5 +3,10 @@
     "datum": "2026-12-03",
     "id": "pv-reserveringsruimte-inhalen",
     "vraag": "Nooit aan pensioenbeleggen gedaan? Kun je oude ruimte nog inhalen?"
+  },
+  {
+    "datum": "2026-12-31",
+    "id": "pv-kindgebonden-budget-vermogensgrens",
+    "vraag": "Tot welk vermogen krijg je kindgebonden budget?"
   }
 ]

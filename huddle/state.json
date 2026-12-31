@@ -1,10 +1,15 @@
 {
   "datum": "2026-12-31",
-  "status": "wacht_op_keuze",
+  "status": "ingepland",
   "id": "pv-kindgebonden-budget-vermogensgrens",
   "bron_van_vraag": "pv-story-vragen/2026-12-31.md (Project Vermogen-bot), herschreven en gecheckt bij Belastingdienst/Dienst Toeslagen (maximaal vermogen kindgebonden budget 2027)",
   "vraag": "Tot welk vermogen krijg je kindgebonden budget?",
   "slide": "huddle/slides/2026-12-31.png",
   "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/huddle/slides/2026-12-31.png",
-  "slack_ts": "1798701309.293309"
+  "slack_ts": "1798701309.293309",
+  "buffer_ids": {
+    "instagram": "6b3638acbb0f54f22dd1c95d",
+    "facebook": "6b3638a45871fb99d5d0cca2"
+  },
+  "gepland_voor": "2026-12-31T17:00:00+01:00"
 }
