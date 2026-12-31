@@ -1,10 +1,10 @@
 {
-  "datum": "2026-12-29",
-  "status": "geen_keuze",
-  "id": "pv-dga-lager-salaris-minder-werk",
-  "bron_van_vraag": "pv-story-vragen/2026-12-29.md (Project Vermogen-bot), herschreven en gecheckt bij Belastingdienst (loon en aanmerkelijk belang, gebruikelijk loon 2026 en 2027)",
-  "vraag": "Mag je salaris lager zijn bij minder werk in je bv?",
-  "slide": "huddle/slides/2026-12-29.png",
-  "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/huddle/slides/2026-12-29.png",
-  "slack_ts": "1798528710.512109"
+  "datum": "2026-12-31",
+  "status": "wacht_op_keuze",
+  "id": "pv-kindgebonden-budget-vermogensgrens",
+  "bron_van_vraag": "pv-story-vragen/2026-12-31.md (Project Vermogen-bot), herschreven en gecheckt bij Belastingdienst/Dienst Toeslagen (maximaal vermogen kindgebonden budget 2027)",
+  "vraag": "Tot welk vermogen krijg je kindgebonden budget?",
+  "slide": "huddle/slides/2026-12-31.png",
+  "asset_url": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/huddle/slides/2026-12-31.png",
+  "slack_ts": "1798701309.293309"
 }
