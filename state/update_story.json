@@ -1,5 +1,5 @@
 {
-  "laatste_datum": "2026-12-20",
+  "laatste_datum": "2027-01-01",
   "laatste_fout_melding": "2026-11-01",
   "geschiedenis": [
     {
@@ -36,6 +36,21 @@
         "Nieuw in de grafiek Belasting per box: heffingskortingen en een lijn met wat je echt betaalt.",
         "De band plus en min 2% geldt nu voor al je beleggingen, ook in je BV en pensioen.",
         "De winst van je BV stopt in het jaar dat je stopt met werken."
+      ]
+    },
+    {
+      "datum": "2027-01-01",
+      "titel": "De planner rekent nu met belastingjaar 2027",
+      "geplaatst": "2027-01-02T16:30:59Z",
+      "asset": "https://raw.githubusercontent.com/thijsverlangen/vermogenslab-stories/main/slides/update-2027-01-01.png",
+      "instagram": "6b3923ed8cfcedbdef38c259",
+      "facebook": "6b3923ef8cfcedbdef38c322",
+      "blokken": [
+        "Nieuw in de planner op vermogenslab.nl.",
+        "Je plan begint nu in 2027 in plaats van 2026. Je leeftijd schuift daardoor een jaar op.",
+        "Alle tarieven en bedragen staan op 2027, van box 1, box 2 en box 3 tot de toeslagen.",
+        "Pensioen en AOW rekenen met de bedragen van 2027. Voor 2032 is de AOW-leeftijd 67 jaar en 3 maanden.",
+        "Bij Scenario's rekent de schakelaar met het nieuwe box 3-stelsel. Dat gaat naar verwachting in 2029 in."
       ]
     }
   ]
